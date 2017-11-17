@@ -1,1 +1,1 @@
-link to [Home](../Home)
+link to [Home](Home)
