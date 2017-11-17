@@ -32,14 +32,14 @@ The `Bool` datatype represents truth values in boolean algebra. `Bool` is used t
 
 
 ### `(&&)` Pronounced "AND"
-Main article : [Data.Bool.(&&)](Data.Bool.(&&)
+Main article : [Data.Bool.(&&)](Data.Bool.(&&))
 ```haskell
 (&&) :: Bool -> Bool -> Bool
 ```
 Returns `True` if both arguments are `True`; otherwise `False`.
 
 ### `(||)` Pronounced "OR" 
-Main article : [Data.Bool.(||)]
+Main article : [Data.Bool.(||)](Data.Bool.(||))
 ```haskell
 (||) :: Bool -> Bool -> Bool
 ```
