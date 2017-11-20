@@ -98,5 +98,5 @@ See also: [Data.Monoid.Any](Data.Monoid.Any)
 ## See Also
 
 * [Data.Bool.(||)](Data.Bool.(||)): the logical OR
-* [Data.Monoid.All](Data.Monoid.All): a Monoid of `&&` in `Bool`
+* [Data.Monoid.Any](Data.Monoid.Any): a Monoid of `||` in `Bool`
 * [Data.Foldable.foldr1](Data.Foldable.foldr1): a right associative fold with no base case.
