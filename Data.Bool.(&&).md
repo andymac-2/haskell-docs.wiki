@@ -5,14 +5,14 @@ True && True
 -- returns True
 ```
 
-See also: [Data.Bool.(||)]((||).md) for a logical OR.
+See also: [Data.Bool.(||)](Data.Bool.(||)) for a logical OR.
 
 ## Syntax
 ### Type Signature
 
 ```haskell
 (&&) :: Bool -> Bool -> Bool
-```haskell
+```
 
 ### Operator Precedence
 
@@ -95,10 +95,10 @@ foldr1 (&&) . map ((=='H') . head) $ ["Haskell", "Horses", "Dome", "Hoogle"]
 -- returns False
 ```
 
-See also: [Data.Monoid.All](../Monoid/All.md)
+See also: [Data.Monoid.All](Data.Monoid.All)
 
 ## See Also
 
-* [(||)]((||).md): the logical OR
-* [Data.Monoid.All](../Monoid/All.md): a Monoid of `&&` in `Bool`
-* [Data.Foldable.foldr1](../Foldable/foldr1.md): a right associative fold.
+* [Data.Bool.(||)](Data.Bool.(||)): the logical OR
+* [Data.Monoid.All](Data.Monoid.All): a Monoid of `&&` in `Bool`
+* [Data.Foldable.foldr1](Data.Foldable.foldr1): a right associative fold.
