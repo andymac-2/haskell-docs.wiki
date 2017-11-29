@@ -46,7 +46,7 @@ Main article : [Data.Bool.(||)](Data.Bool.(||))
 Returns `True` if any one of the arguments are `True`; otherwise `False`.
 
 ### `not`
-[Main article : Data.Bool.not](not.md)
+Main article : [Data.Bool.not](not.md)
 ```haskell
 not :: Bool -> Bool
 ```
@@ -60,7 +60,7 @@ otherwise :: Bool
 Defined as `True`
 
 ### `bool`
-[Main article : Data.Bool.bool](Data.Bool.bool)
+Main article : [Data.Bool.bool](Data.Bool.bool)
 ```haskell
 bool :: a -> a -> Bool -> a
 ```
