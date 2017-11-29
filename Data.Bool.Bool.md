@@ -10,7 +10,7 @@ The <strong>`Bool`</strong> datatype represents boolean `True` or `False` values
 data Bool :: *
 ```
 
-### Contrustors
+### Contructors
 
 ```haskell
 True
@@ -53,14 +53,14 @@ not :: Bool -> Bool
 Returns `True` if the argument is `False`; otherwise `False`
 
 ### `otherwise`
-Main article : [Data.Bool.otherwise]
+Main article : [Data.Bool.otherwise](Data.Bool.otherwise)
 ```haskell
 otherwise :: Bool
 ```
 Defined as `True`
 
 ### `bool`
-[Main article : Data.Bool.bool](otherwise.md)
+[Main article : Data.Bool.bool](Data.Bool.bool)
 ```haskell
 bool :: a -> a -> Bool -> a
 ```
